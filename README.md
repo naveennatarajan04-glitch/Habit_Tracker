@@ -122,3 +122,8 @@ Users can log past dates they missed. The same validation applies — no future 
 - JWT tokens expire in 7 days
 - All habit routes require a valid JWT
 - Users can only access their own habits (userId scoped queries)
+
+
+## Submission Notes
+
+Built with React, Node.js, Express, Prisma (SQLite), JWT, and Luxon for timezone handling.
